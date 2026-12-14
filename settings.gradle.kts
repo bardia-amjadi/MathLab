@@ -13,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "PowerMath"
-include(":app", ":core")
+include(":app", ":core", ":wear")
